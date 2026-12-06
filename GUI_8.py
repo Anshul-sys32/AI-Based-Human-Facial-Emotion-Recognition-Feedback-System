@@ -36,7 +36,9 @@ centerTextHeight = (root.winfo_screenheight()*20//100)
 centerTextWidth = (root.winfo_screenwidth()*20//100)
 root.geometry('800x600')
 developer_link = ctk.CTkButton(root, text="Developer · Anshul-sys32 on GitHub", command=lambda: webbrowser.open("https://github.com/Anshul-sys32"), fg_color="transparent", border_width=1)
-developer_link.place(relx=0.5, rely=1.0, y=-10, anchor="s")
+developer_link.place(relx=0.30, rely=1.0, y=-10, anchor="s")
+support_link = ctk.CTkButton(root, text="Buy me a coffee", command=lambda: webbrowser.open("https://support.anshulchauhan405405.workers.dev/"), fg_color="transparent", border_width=1)
+support_link.place(relx=0.73, rely=1.0, y=-10, anchor="s")
 
 # Audio files...
 script_dir = os.path.dirname(__file__)
