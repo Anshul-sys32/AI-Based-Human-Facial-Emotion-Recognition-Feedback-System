@@ -9,6 +9,7 @@ import re
 import csv
 import subprocess
 import sys
+import webbrowser
 import cv2
 from mtcnn import MTCNN
 from deepface import DeepFace
@@ -34,6 +35,8 @@ root.configure(bg="black")
 centerTextHeight = (root.winfo_screenheight()*20//100)
 centerTextWidth = (root.winfo_screenwidth()*20//100)
 root.geometry('800x600')
+developer_link = ctk.CTkButton(root, text="Developer · Anshul-sys32 on GitHub", command=lambda: webbrowser.open("https://github.com/Anshul-sys32"), fg_color="transparent", border_width=1)
+developer_link.place(relx=0.5, rely=1.0, y=-10, anchor="s")
 
 # Audio files...
 script_dir = os.path.dirname(__file__)
